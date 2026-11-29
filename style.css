@@ -204,7 +204,10 @@ footer {
 
 @media (min-width: 600px) {
     .detail {
-        dt{color:var(--accent);}
+        dt {
+            color: var(--accent);
+        }
+
         grid-template-columns: 1fr 2fr;
     }
 
@@ -230,20 +233,20 @@ footer {
 
 }
 
-    body {
-        background: linear-gradient(135deg, #0b0f19, #121a29);
-    }
+body {
+    background: linear-gradient(135deg, #0b0f19, #121a29);
+}
 
-    .card {
-        background: #1a202c;
-        color: #f7fafc;
-        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.6);
-    }
+.card {
+    background: #1a202c;
+    color: #f7fafc;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.6);
+}
 
-    .detail dl {
-        background: rgba(20, 25, 35, 0.95);
-        color: #fff;
-    }
+.detail dl {
+    background: rgba(20, 25, 35, 0.95);
+    color: #fff;
+}
 
 
 @keyframes rise {
@@ -298,20 +301,21 @@ footer {
     animation: shimmer 1.4s ease-in-out infinite;
 }
 
-body.is-loading .skeleton { 
-    display: block; 
+body.is-loading .skeleton {
+    display: block;
 }
 
-body.is-loading .card { 
-    display: none; 
+body.is-loading .card {
+    display: none;
 }
 
 @keyframes shimmer {
-    from { 
-        background-position: 100% 50%; 
+    from {
+        background-position: 100% 50%;
     }
-    to { 
-        background-position: 0 50%; 
+
+    to {
+        background-position: 0 50%;
     }
 }
 
@@ -348,3 +352,5 @@ body.is-loading .card {
     display:
         block;
 }
+
+dialog::backdrop { background: rgba(0, 0, 0, 0.7); }
